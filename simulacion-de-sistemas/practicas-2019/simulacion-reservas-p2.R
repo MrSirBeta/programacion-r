@@ -1,11 +1,11 @@
-#Leandro Orozco Betancur C.C. 1026161029
+# Pr√°ctica acad√©mica: simulaci√≥n de capacidad y utilidad
 
 FUD<-function(x)
 {
-#x es el n˙mero de reservas aceptadas
+#x es el n√∫mero de reservas aceptadas
   #inicializar total clientes que llegan
   NCH=0
-  # generar un n˙mero aleatorio r
+  # generar un n√∫mero aleatorio r
   # si r<=0.05, el cliente no llega
   for (i in 1:x)
   {
@@ -26,9 +26,9 @@ FUD<-function(x)
 }
 
 
-#Experimento de simulaciÛn
+#Experimento de simulaci√≥n
 #para k ejecuciones, calcular la utilidad esperada diaria
-#y el promedio sobre los k dÌas simulados
+#y el promedio sobre los k d√≠as simulados
 #dado que se aceptaron x reservas
 
 experimento<-function(x,k)
@@ -45,12 +45,12 @@ experimento<-function(x,k)
 }
 
 
-#Experimento 2 de simulaciÛn
+#Experimento 2 de simulaci√≥n
 #para k ejecuciones, calcular la utilidad esperada diaria
-#y el promedio sobre los k dÌas simulados
+#y el promedio sobre los k d√≠as simulados
 #x son las reservas iniciales aceptadas (100)
 #se aumentan las reservas aceptadas de a una reserva, hasta x+n
-#ns es el n˙mero de simulaciones para calcular el promedio diario (500)
+#ns es el n√∫mero de simulaciones para calcular el promedio diario (500)
 experimento2<-function(x,n,ns)
 {
   # rep crea vector e de n entradas y lo llena de ceros
@@ -68,21 +68,21 @@ res<-experimento2(100,11,1000)
 plot(res)
 
 hist(res, main="Histograma")
-#MÌnimo
+#M√≠nimo
 min(res)
-#M·ximo
+#M√°ximo
 max(res)
-#Media aritmÈtica
+#Media aritm√©tica
 mean(res)
-#Media geomÈtrica
+#Media geom√©trica
 geometric<-function(x) exp(sum(log(x))/length(x))
 geometric(res)
-#Media armÛnica
+#Media arm√≥nica
 armonic<-1/mean(1/res)
 armonic
 #Mediana
 median(res)
-#DesviaciÛn est·ndar
+#Desviaci√≥n est√°ndar
 sd(res)
 #Varianza
 var(res)
