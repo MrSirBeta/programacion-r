@@ -2,10 +2,10 @@
 
 FUD<-function(x)
 {
-#x es el número de reservas aceptadas
+#x es el nÃºmero de reservas aceptadas
   #inicializar total clientes que llegan
   NCH=0
-  # generar un número aleatorio r
+  # generar un nÃºmero aleatorio r
   # si r<=0.05, el cliente no llega
   for (i in 1:x)
   {
@@ -26,9 +26,9 @@ FUD<-function(x)
 }
 
 
-#Experimento de simulación
+#Experimento de simulaciÃ³n
 #para k ejecuciones, calcular la utilidad esperada diaria
-#y el promedio sobre los k días simulados
+#y el promedio sobre los k dÃ­as simulados
 #dado que se aceptaron x reservas
 
 experimento<-function(x,k)
@@ -45,12 +45,12 @@ experimento<-function(x,k)
 }
 
 
-#Experimento 2 de simulación
+#Experimento 2 de simulaciÃ³n
 #para k ejecuciones, calcular la utilidad esperada diaria
-#y el promedio sobre los k días simulados
+#y el promedio sobre los k dÃ­as simulados
 #x son las reservas iniciales aceptadas (100)
 #se aumentan las reservas aceptadas de a una reserva, hasta x+n
-#ns es el número de simulaciones para calcular el promedio diario (500)
+#ns es el nÃºmero de simulaciones para calcular el promedio diario (500)
 experimento2<-function(x,n,ns)
 {
   # rep crea vector e de n entradas y lo llena de ceros
@@ -68,21 +68,21 @@ res<-experimento2(100,11,1000)
 plot(res)
 
 hist(res, main="Histograma")
-#Mínimo
+#MÃ­nimo
 min(res)
-#Máximo
+#MÃ¡ximo
 max(res)
-#Media aritmética
+#Media aritmÃ©tica
 mean(res)
-#Media geométrica
+#Media geomÃ©trica
 geometric<-function(x) exp(sum(log(x))/length(x))
 geometric(res)
-#Media armónica
+#Media armÃ³nica
 armonic<-1/mean(1/res)
 armonic
 #Mediana
 median(res)
-#Desviación estándar
+#DesviaciÃ³n estÃ¡ndar
 sd(res)
 #Varianza
 var(res)
