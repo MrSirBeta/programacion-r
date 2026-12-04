@@ -1,8 +1,8 @@
 coin<-function(n)
 {
-# generar n números aleatorios y guardarlos en vector x
+# generar n nÃºmeros aleatorios y guardarlos en vector x
 x<-runif(n,min=0, max=1)
-# contar cuántos x son caras (<=0.5) y sellos
+# contar cuÃ¡ntos x son caras (<=0.5) y sellos
 c<-sum(x<=0.5);
 s<-sum(x>0.5);
 dif=abs(c-s);
@@ -24,8 +24,8 @@ return (sum(e)/k);
 }
 
 experiment<-function(k,n)
-# sapply aplica la función coin a la secuencia 1:k
-# el resultado de la función es la fracción de veces
+# sapply aplica la funciÃ³n coin a la secuencia 1:k
+# el resultado de la funciÃ³n es la fracciÃ³n de veces
 # que se gana en k juegos de n lanzamientos
 {
 resp<-sapply(1:k, function(x) coin(n));
