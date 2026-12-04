@@ -1,4 +1,4 @@
-#Leandro Orozco Betancur C.C. 1026161029
+# Pr√°ctica acad√©mica: simulaci√≥n de demanda y ventas
 
 FUD<-function(x)
 {
@@ -26,10 +26,10 @@ FUD<-function(x)
   return (UD)
 }
 
-#Experimento de simulaciÛn
+#Experimento de simulaci√≥n
 #para k ejecuciones, calcular la utilidad esperada diaria
-#y el promedio sobre los k dÌas simulados
-#x es un n˙mero arbitrario que no se tiene en cuenta en ninguna funciÛn, solo
+#y el promedio sobre los k d√≠as simulados
+#x es un n√∫mero arbitrario que no se tiene en cuenta en ninguna funci√≥n, solo
 #sirve para invocar FUD(x)
 
 experimento<-function(x,k)
@@ -46,12 +46,12 @@ experimento<-function(x,k)
 }
 
 
-#Experimento 2 de simulaciÛn
+#Experimento 2 de simulaci√≥n
 #para k ejecuciones, calcular la utilidad esperada diaria
-#y el promedio sobre los k dÌas simulados
-#x es un n˙mero arbitrario que no se tiene en cuenta en ninguna funciÛn, solo
+#y el promedio sobre los k d√≠as simulados
+#x es un n√∫mero arbitrario que no se tiene en cuenta en ninguna funci√≥n, solo
 #sirve para invocar FUD(x)
-#ns es el n˙mero de simulaciones para calcular el promedio diario
+#ns es el n√∫mero de simulaciones para calcular el promedio diario
 experimento2<-function(x,n,ns)
 {
   # rep crea vector e de n entradas y lo llena de ceros
@@ -63,25 +63,25 @@ experimento2<-function(x,n,ns)
   return (e);
 }
 
-#1000 dÌas simulados
+#1000 d√≠as simulados
 res<-experimento2(100,10,1000)
 plot(res)
 
-#MÌnimo
+#M√≠nimo
 min(res)
-#M·ximo
+#M√°ximo
 max(res)
-#Media aritmÈtica
+#Media aritm√©tica
 mean(res)
-#Media geomÈtrica
+#Media geom√©trica
 geometric<-function(x) exp(sum(log(x))/length(x))
 geometric(res)
-#Media armÛnica
+#Media arm√≥nica
 armonic<-1/mean(1/res)
 armonic
 #Mediana
 median(res)
-#DesviaciÛn est·ndar
+#Desviaci√≥n est√°ndar
 sd(res)
 #Varianza
 var(res)
