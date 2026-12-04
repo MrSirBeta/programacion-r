@@ -1,3 +1,8 @@
-# Prácticas de simulación en R
+# Ejercicios de simulación en R
 
-Scripts de ejercicios sobre parqueadero, organizados en cuatro puntos. Revisa la descripción del ejercicio en el código antes de ejecutarlo.
+Scripts organizados por el proceso que modelan.
+
+- [Semanas necesarias para aprobar el curso](simulacion-semanas-curso-aprobacion.R).
+- [Vida útil y fallas de rodamientos](simulacion-vida-util-rodamientos.R).
+- [Tiempo de preparación de un desayuno](simulacion-tiempo-preparacion-desayuno.R).
+- [Probabilidades de una máquina tragamonedas](simulacion-maquina-tragamonedas.R).
